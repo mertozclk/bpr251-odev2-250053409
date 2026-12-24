@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Kitaplığım  </string>
+    <string name="detay_baslik">Kitap Detayı</string>
+    <string name="geri">Geri</string>
+    <string name="yazar_format">Yazar: %1$s</string>
+    <string name="tur_format">Tür: %1$s</string>
+    <string name="okunan_sayfa_etiket">Okunan sayfa</string>
+    <string name="sayfa_aralik_hatasi">0 ile %1$d arasında bir sayı girin.</string>
+    <string name="puan_baslik">Puan (yalnızca bitmiş kitaplar için)</string>
+    <string name="puan_degeri">%1$d ★</string>
+    <string name="paylas_metni">%1$s — %2$s</string>
+    <string name="kitap_adi_etiket">Kitap adı</string>
+    <string name="yazar_etiket">Yazar</string>
+    <string name="sayfa_sayisi_etiket">Sayfa sayısı</string>
+    <string name="sayfa_sayisi_hatasi">1 ile 5000 arasında bir sayı girin.</string>
+    <string name="tur_sec_etiket">Tür</string>
+    <string name="kitap_ekle">Kitap ekle</string>
+    <string name="tumu">Tümü</string>
+    <string name="liste_bos">Bu seçimde kitap yok.</string>
+    <string name="kitap_bulunamadi">Kitap bulunamadı</string>
+    <string name="henuz_baslanmadi">Henüz başlanmadı</string>
+    <string name="okundu">Okundu</string>
+        <string name="sayfa_durumu">%1$d / %2$d sayfa (%%%3$d)</string>
+        <string name="ozet_satiri">%1$d kitap  %2$d okundu  %3$d sayfa okundu</string>
+        <string name="durum_baslamamis">Başlamaya ne dersin?</string>
+        <string name="durum_az">Güzel gidiyor</string>
+        <string name="durum_yari">Yarıyı geçtin</string>
+        <string name="durum_bitti">Tebrikler, bitirdin!</string>
+        <string name="guncelle">Güncelle</string>
+        <string name="kaydet">Kaydet</string>
+        <string name="paylas">Paylaş</string>
+        <string name="sil">Sil</string>
+        <string name="hatali_sayfa">Geçerli bir sayfa değeri girin.</string>
+</resources>
